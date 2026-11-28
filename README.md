@@ -1,22 +1,15 @@
-<table border="0" width="550">
-  <tr>
-    <td align="center" valign="top" width="160">
-      <br>
-      <img src="avatar.jpg" width="160" style="border-radius: 50%; border: 2px solid #ff2222;" />
-      <br>
-      <code><b>charlotte</b></code>
-      <p><font color="#ff2222" size="2"><code>she/her</code></font></p>
-    </td>
-    <td align="left" valign="top" style="padding-left: 25px;">
-      <h3>reverse engineer</h3>
-      <pre lang="ansi">
-stack: python, c, cpp, asm, bash
-tools: ida, ghidra, nvim
-      </pre>
-      <p>
-        <a href="https://x.com/goldscatter"><code>x.com</code></a> &nbsp;
-        <a href="https://ru.pronouns.page/@shaaaa"><code>pronouns.page</code></a> &nbsp;
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt=" charlotte"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="38.571%" alt=""></picture><a href="https://ru.pronouns.page/@shaaaa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="pronounsdotpage"></picture></a><a href="https://x.com/goldscatter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="x"></picture></a><a href="https://t.me/+79999916895"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="7.619%" alt="telegram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="38.571%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="about me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://metawka.github.io/expressive-profile/?from=1077133"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
+</div>

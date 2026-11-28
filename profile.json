@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "login": "1077133",
+  "seed": "#FF5CA8",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "wave",
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hidden": [
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "",
+    "name": "charlotte",
+    "subtitle": "she/her",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": []
+  },
+  "about": {
+    "title": "about me",
+    "items": [
+      {
+        "icon": "engineering",
+        "label": "reverse engineer"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "linux enthusiast"
+      },
+      {
+        "icon": "code",
+        "label": "software developer"
+      }
+    ]
+  },
+  "stack": {
+    "title": "stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:c",
+            "label": "c"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "cpp"
+          },
+          {
+            "icon": "brand:assemblyscript",
+            "label": "asm"
+          },
+          {
+            "icon": "brand:gnubash",
+            "label": "bash"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "rust"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:pronounsdotpage",
+        "url": "https://ru.pronouns.page/@shaaaa"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/goldscatter"
+      },
+      {
+        "icon": "brand:telegram",
+        "url": "https://t.me/+79999916895"
+      }
+    ],
+    "variant": "icon",
+    "fill": "tonal",
+    "card": true,
+    "shape": "cookie"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://example.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
