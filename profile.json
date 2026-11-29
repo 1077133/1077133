@@ -18,10 +18,10 @@
     "buttons"
   ],
   "hidden": [
-    "projects",
-    "stats",
+    "buttons",
     "streak",
-    "buttons"
+    "stats",
+    "about"
   ],
   "hero": {
     "greeting": "",
@@ -35,16 +35,8 @@
     "title": "about me",
     "items": [
       {
-        "icon": "engineering",
-        "label": "reverse engineer"
-      },
-      {
-        "icon": "brand:linux",
-        "label": "linux enthusiast"
-      },
-      {
-        "icon": "code",
-        "label": "software developer"
+        "icon": "mood_heart",
+        "label": ""
       }
     ]
   },
@@ -73,6 +65,39 @@
           {
             "icon": "brand:rust",
             "label": "rust"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "kotlin"
+          }
+        ]
+      },
+      {
+        "title": "tools",
+        "items": [
+          {
+            "icon": "code",
+            "label": "ghidra"
+          },
+          {
+            "icon": "code",
+            "label": "x64dbg"
+          },
+          {
+            "icon": "code",
+            "label": "radare2"
+          },
+          {
+            "icon": "code",
+            "label": "binaryninja"
+          },
+          {
+            "icon": "code",
+            "label": "frida"
+          },
+          {
+            "icon": "code",
+            "label": "pwndbg"
           }
         ]
       }
@@ -111,10 +136,6 @@
       {
         "icon": "brand:x",
         "url": "https://x.com/goldscatter"
-      },
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/+79999916895"
       }
     ],
     "variant": "icon",
