@@ -1,5 +1,5 @@
 {
- "key": "ca017016",
+ "key": "f4d53f5",
  "stars": 0,
  "contributions": 41,
  "repos": 2,
@@ -94,9 +94,13 @@
    {
     "c": 0,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
